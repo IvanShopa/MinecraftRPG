@@ -1,0 +1,32 @@
+.componentWin0 {
+  bottom: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.componentWin1 {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  font-size: 90px;
+  font-weight: bold;
+  padding: 30px;
+  text-align: center;
+}
+
+.componentWin2 {
+  background-image:
+    url(assets/backs/block-of-diamond.png);
+  background-size: 48px;
+  padding: 30px;
+}
+
+.componentWin3 {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  font-size: 60px;
+  font-weight: bold;
+  padding: 30px;
+  width: 100%;
+}

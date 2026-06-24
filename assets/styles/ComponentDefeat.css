@@ -1,0 +1,32 @@
+.componentDefeat0 {
+  bottom: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.componentDefeat1 {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  font-size: 90px;
+  font-weight: bold;
+  padding: 30px;
+  text-align: center;
+}
+
+.componentDefeat2 {
+  background-image:
+    url(assets/backs/block-of-iron.png);
+  background-size: 48px;
+  padding: 30px;
+}
+
+.componentDefeat3 {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  font-size: 60px;
+  font-weight: bold;
+  padding: 30px;
+  width: 100%;
+}

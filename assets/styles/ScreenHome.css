@@ -1,0 +1,19 @@
+.screenHome0 {
+  align-items: center;
+  background-image:
+    url(assets/backs/block-of-copper.png);
+  background-size: 48px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+}
+
+.screenHome1 {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  font-size: 200px;
+  font-weight: bold;
+  padding: 50px 100px;
+}

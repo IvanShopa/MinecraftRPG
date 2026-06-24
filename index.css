@@ -1,0 +1,51 @@
+:focus {
+  outline: none;
+}
+
+* {
+  border: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  background-repeat: repeat-x, repeat;
+  background-size: 234px, 468px;
+  height: 100%;
+  user-select: none;
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    background-image:
+      url(assets/backs/light-header.png),
+      url(assets/backs/light-base.png);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-image:
+      url(assets/backs/dark-header.png),
+      url(assets/backs/dark-base.png);
+  }
+}
+
+minecraft-rpg {
+  display: block;
+  height: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  pointer-events: none;
+}

@@ -1,0 +1,82 @@
+.componentPlayer0 {
+  bottom: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.componentPlayer1 {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 15px 20px 15px;
+}
+
+.componentPlayer2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.componentPlayer3 {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+}
+
+.componentPlayer4 {
+  aspect-ratio: 1 / 1;
+  height: 75px;
+  object-fit: contain;
+}
+
+.componentPlayer5 {
+  color: white;
+  font-family: monospace;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.componentPlayer6 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 450px;
+}
+
+.componentPlayer7 {
+  color: white;
+  font-family: monospace;
+  font-size: 90px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.componentPlayer8 {
+  background-color: white;
+  height: 100%;
+}
+
+.componentPlayer9 {
+  height: 100%;
+}
+
+.componentPlayer10 {
+  background-image:
+    url(assets/backs/block-of-emerald.png);
+  background-size: 48px;
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+}
+
+.componentPlayer11 {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  font-size: 60px;
+  font-weight: bold;
+  padding: 15px;
+  width: 100%;
+}
